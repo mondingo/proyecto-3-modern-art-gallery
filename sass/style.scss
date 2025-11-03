@@ -1,0 +1,540 @@
+@import "./abstracts/abstracts";
+@import "./vendors/vendors";
+@import "./base/base";
+@import "./components/components";
+@import "./layout/layout";
+@import "./pages/pages";
+@import "./themes/themes";
+@import "settings";
+
+.hero-image > img{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    @include breakpoint(tablet){
+        height: 600px;
+    }
+
+    @include breakpoint(desktop){
+        width: 55%;
+        height: 100%;
+        margin-left: 45%;
+    }
+}
+
+.hero-image{
+    @include breakpoint(desktop){
+        background-color: black;
+    }
+}
+.hero{
+    @include breakpoint(tablet){
+        display: grid;
+        height: 600px;
+        grid-template-columns: 6fr 4fr;
+        grid-template-rows: 1fr 1fr 1fr;
+    }
+
+    @include breakpoint(desktop){
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-template-rows: 500px;
+    }
+
+}
+
+
+h1{
+    font-family: "Big Shoulders", sans-serif;
+    margin-top: 8%;
+    font-size: 60px;
+    line-height: 90%;
+    margin-bottom: 10%;
+
+    @include breakpoint(tablet){
+        margin-top: 35%;
+    }
+
+    @include breakpoint(desktop){
+        position: absolute;
+        right: 590px;
+        top: 0px;
+        color: white;
+        width: 90%;
+        font-size: 70px;
+
+    }
+    
+}
+
+.hero-info {
+    padding-left: 5%;
+    padding-right: 7%;
+    margin-left: 0px;
+    position: relative;
+    @include breakpoint(desktop){
+        align-content: center;
+        width: 90%;
+        right: 70px;
+        top: 0px;
+
+    }
+}
+
+.hero-info h1, .boton1 p, .boton2 p{
+    text-transform: uppercase;
+}
+
+.hero-info>p{
+    font-family: "Outfit", sans-serif;
+    font-size: 19px;
+    line-height: 32px;
+    color: $gris;
+    margin-bottom: 30px;
+}
+
+.boton1{
+    display: grid;
+    grid-template-columns: 8fr 2fr;
+    grid-template-rows: auto;
+    width: 70%;
+    @include breakpoint(tablet){
+        width: 80%;
+    }
+
+    @include breakpoint(desktop){
+        width: 70%;
+    }
+    & p{
+        background-color: $negro;
+        color: $blanco;
+        padding: 20px 30px;
+        text-align: center;
+        font-family: "Big Shoulders", sans-serif;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+
+    & button{
+        background-color: $marron;
+        border: none;
+        display: flex;     
+        justify-content: center; 
+        align-items: center;
+        
+        & img{
+            width: 20%;
+            color: white;
+        }
+    }
+}
+
+.fotos {
+    /* Estilos Móvil */
+    
+    @include breakpoint(tablet) {
+        display: grid;
+        gap: 10px;
+        grid-template-columns: 1fr 1fr; 
+        grid-template-rows: auto auto auto 1fr; 
+        padding: 50px 5%;
+        margin-bottom: 60px;
+    }
+
+    @include breakpoint(tablet) {
+        margin-left: 6%;
+        margin-right: 6%;
+    }
+}
+
+.fotos .foto1{
+    margin-top: 100px;
+    width: 100%;
+    padding: 20px;
+    aspect-ratio: 1;
+    @include breakpoint(tablet) {
+        margin-top: 0;
+        grid-column: 2/3;
+        grid-row: 1/3;
+        padding: 0;
+        width: 100%;
+    }
+
+    @include breakpoint(desktop) {
+        aspect-ratio: 1.6;
+    }
+
+}
+
+h2{
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 60px;
+    line-height: 90%;
+    text-transform: uppercase;
+    padding-left: 20px;
+    @include breakpoint(tablet) {
+        grid-column: 1/2;
+        grid-row: 1/2;
+        height: auto;
+    }
+}
+
+.fotos > h2{
+    @include breakpoint(tablet) {
+        padding-top: 40px;
+        font-size: 50px;
+        padding-right: 20px;
+    }
+}
+
+.fotos p{
+    font-family: "Outfit", sans-serif;
+    font-size: 19px;
+    line-height: 32px;
+    color: $gris;
+    margin-bottom: 30px;
+    padding: 20px;
+    @include breakpoint(tablet) {
+        grid-column: 1/2;
+        grid-row: 2/3;
+        line-height: 30px;
+    }
+}
+
+.fotos .foto2{
+    width: 100%;
+    padding: 20px;
+    aspect-ratio: 3/4;
+    @include breakpoint(tablet) {
+        padding: 0;
+        grid-column: 1/2;
+        grid-row: 3/5;
+        aspect-ratio: 2/4;
+        object-fit: cover;
+        object-position: 50% 100%;
+        height: 100%;
+    }
+}
+
+.fotos .foto3{
+    width: 100%;
+    padding: 0px 20px;
+    aspect-ratio: 2;
+    @include breakpoint(tablet) {
+        aspect-ratio: 1.2;
+        padding: 0;
+        grid-column: 2/3;
+        grid-row: 3/4;
+    }
+}
+
+.fotos .cuadrotexto1{
+    width: calc(100% - 40px);
+    background-color: $negro;
+    color: white;
+    margin: 20px;
+    padding-top: 50px;
+    aspect-ratio: 1.1;
+    & p{
+        color: white;
+        @include breakpoint(tablet) {
+            padding-right: 35px;
+        }
+
+    }
+
+    @include breakpoint(tablet) {
+        width: 100%;
+        grid-column: 2/3;
+        grid-row: 4/5;
+        aspect-ratio: 11/13;
+        padding-top: 80px;
+        margin: 0px;
+    }
+
+    @include breakpoint(desktop) {
+       & h2{
+        padding: 0% 10%;
+        margin-bottom: 40px;
+       }
+       & p{
+        padding: 0% 10%;
+       }
+    }
+}
+
+.aside1{
+    width: 100%;
+    aspect-ratio: 1.1;
+    padding-top: 14%;
+    padding-left: 4%;
+    background-color: $negro;
+    color: white;
+    & h2{
+        font-size: 25px;
+        margin-bottom: 14%;
+        @include breakpoint(tablet) {
+            width: 25%;
+        }
+    }
+
+    & p{
+        padding-left: 4%;
+        font-family: "Outfit", sans-serif;
+        font-size: 17px;
+        padding-right: 6%;
+        line-height: 150%;
+        @include breakpoint(tablet) {
+            width: 48%;
+    
+        }
+
+    }
+
+    @include breakpoint(tablet) {
+        aspect-ratio: 3;
+        display: flex;
+        padding-top: 8%;
+        margin-bottom: 10px;
+        & .iconos{
+            display: flex;
+        }
+    }
+
+    @include breakpoint(desktop) {
+        aspect-ratio: 4.6;
+    }
+}
+
+.iconos{
+    margin: 20px;
+    margin-top: 40px;
+    @include breakpoint(tablet) {
+        margin-top: 0;
+        padding-right: 0px;
+        width: 25%;
+        justify-content: flex-end;
+    }
+
+}
+
+.iconos a{
+    padding-right: 15px;
+}
+
+.aside2{
+    position: relative;
+}
+
+.aside2 img{
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    background-size: 200px;
+    @include breakpoint(tablet) {
+        aspect-ratio: 1.3;
+    }
+
+    @include breakpoint(desktop) {
+        aspect-ratio: 1.9;
+    }
+
+    
+}
+
+.boton2{
+    position: absolute;
+    top: 0;
+    display: grid;
+    grid-template-columns: 2fr 8fr;
+    grid-template-rows: auto;
+    width: 65%;
+    @include breakpoint(tablet) {
+        width: 35%;
+        margin-left: 40px;
+    }
+
+    @include breakpoint(desktop) {
+        width: 20%;
+        margin-left: 140px;
+    }
+    & p{
+        background-color: $negro;
+        color: $blanco;
+        padding: 30px;
+        text-align: center;
+        font-family: "Big Shoulders", sans-serif;
+        font-weight: bold;
+        letter-spacing: 2px;
+        @include breakpoint(tablet) {
+            font-size: 20px;
+            padding: 25px 30px;
+
+        }
+    }
+
+    & button{
+        background-color: $marron;
+        border: none;
+        display: flex;     
+        justify-content: center; 
+        align-items: center;
+        transform: rotate(180deg);
+        
+        & img{
+            width: 20%;
+            color: white;
+            @include breakpoint(tablet) {
+                width: 50%;
+            }
+
+        }
+    }
+}
+
+.aside3{
+    width: 100%;
+    aspect-ratio: 0.7;
+    padding-top: 14%;
+    padding-left: 0%;
+    background-color: $negro;
+    color: white;
+    @include breakpoint(tablet) {
+        display: flex;
+        aspect-ratio: 1.6;
+    
+    }
+
+    @include breakpoint(desktop) {
+        aspect-ratio: 2.5;
+        padding-top: 0;
+    
+    }
+    
+    & h2{
+        font-size: 56px;
+        margin-bottom: 14%;
+    }
+
+    & h3{
+        color: $marron;
+        text-transform: uppercase;
+        font-family: "Big Shoulders", sans-serif;
+        font-size: 30px;
+        padding-left: 20px;
+        padding-bottom: 20px;
+    }
+
+    & p{
+        padding-left: 20px;
+        font-family: "Outfit", sans-serif;
+        font-size: 18px;
+        padding-right: 6%;
+        line-height: 180%;
+
+    }
+
+    & p:nth-of-type(3){
+        padding-bottom: 20px;
+    }
+}
+
+.aside3 .part1{
+    @include breakpoint(tablet) {
+        width: 40%;
+        padding: 20px;
+    }
+
+    @include breakpoint(desktop) {
+        width: 50%;
+        padding-top: 80px;
+        padding-left: 100px;
+        padding-right: 300px;
+    }
+}
+
+.aside3 .part2{
+    @include breakpoint(tablet) {
+        width: 60%;
+    }
+    @include breakpoint(desktop) {
+        width: 42%;
+        padding-top: 80px;
+    }
+}
+
+
+.aside4{
+    width: 100%;
+    background-color: $marron;
+    aspect-ratio: 1.2;
+    & h2{
+        padding:40px 30px;
+        font-size: 25px;
+        @include breakpoint(tablet) {
+            width: 25%;
+        }
+
+        @include breakpoint(desktop) {
+            width: 30%;
+            padding-left: 120px;
+            padding-top: 4%;
+        }
+    }
+
+    & p{
+        padding: 50px 30px;
+        font-family: "Outfit", sans-serif;
+        font-size: 17px;
+        line-height: 150%;
+        @include breakpoint(tablet) {
+            width: 48%;
+        }
+        @include breakpoint(desktop) {
+            width:40%;
+        }
+
+
+    }
+    & .iconos2{
+        padding: 30px;
+        & a{
+            padding-right: 15px;
+        }
+
+        @include breakpoint(desktop) {
+            width: 30%;
+            padding-left: 150px;
+        }
+    }
+
+    @include breakpoint(tablet) {
+        aspect-ratio: 3;
+        display: flex;
+        padding-top: 0%;
+        margin-bottom: 10px;
+        & .iconos2{        
+                margin-top: 0;
+                width: 25%;
+                justify-content: flex-end;
+        
+        
+        }
+        
+    }
+
+    @include breakpoint(desktop) {
+        aspect-ratio: 6;
+        display: flex;
+        padding-top: 0%;
+        margin-bottom: 10px;
+        & .iconos2{        
+                margin-top: 0;
+                width: 25%;
+                justify-content: flex-end;
+        
+        
+        }
+        
+    }
+}
